@@ -8,7 +8,7 @@ We're happy to hear from you.
 
 Email: bingoappsbingo@icloud.com
 
-When contacting us about an issue, please include a brief description of what happened and, if possible, your iOS version.
+When contacting us about an issue, please include a brief description of what happened and, if possible, your device model and operating system version (for example, iOS or Android version).
 
 ## Privacy
 
