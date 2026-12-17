@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluya</title>
+    <meta name="description" content="Track your cycle with Fluya. Get it on Google Play or the App Store.">
+    <!-- Redirect page only: keep it out of search results. -->
+    <meta name="robots" content="noindex">
+
+    <!-- Link previews -->
+    <meta property="og:title" content="Fluya">
+    <meta property="og:description" content="Track your cycle with Fluya. Get it on Google Play or the App Store.">
+    <meta property="og:url" content="https://andressalessa-dev.github.io/fluya-support/download.html">
+    <meta property="og:site_name" content="Fluya">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Fluya">
+    <meta name="twitter:description" content="Track your cycle with Fluya. Get it on Google Play or the App Store.">
+    <!-- Preview image: add when Fluya brand assets exist, e.g.
+    <meta property="og:image" content="https://andressalessa-dev.github.io/fluya-support/assets/fluya-preview.png">
+    <meta name="twitter:image" content="https://andressalessa-dev.github.io/fluya-support/assets/fluya-preview.png">
+    and change twitter:card to summary_large_image. -->
+
+    <script>
+      (function () {
+        var ua = navigator.userAgent || "";
+        var play = "https://play.google.com/store/apps/details?id=app.mycycle.tracker";
+        var appStore = "https://apps.apple.com/app/id6807504673";
+        // Keep query parameters (for example utm tags) for Google Play.
+        var query = window.location.search.replace(/^\?/, "");
+        if (/Android/i.test(ua)) {
+          window.location.replace(query ? play + "&" + query : play);
+        } else if (/iPhone|iPad|iPod/i.test(ua) ||
+                   (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) {
+          // The last check catches iPadOS, which reports itself as a Mac.
+          window.location.replace(appStore);
+        }
+      })();
+    </script>
+
+    <!-- Same theme stylesheet as the support and privacy pages. -->
+    <link rel="stylesheet" href="/fluya-support/assets/css/style.css">
+    <style>
+      .store-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+      .store-buttons a {
+        display: inline-block; padding: 10px 20px; border-radius: 6px;
+        border: 1px solid #d0d7de; font-weight: 600; text-decoration: none;
+      }
+      .store-buttons a:hover { background: #f6f8fa; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      <h1>Fluya</h1>
+      <p>Track your cycle with Fluya. Choose your store to download the app.</p>
+      <div class="store-buttons">
+        <a href="https://play.google.com/store/apps/details?id=app.mycycle.tracker">Google Play</a>
+        <a href="https://apps.apple.com/app/id6807504673">App Store</a>
+      </div>
+    </div>
+  </body>
+</html>
